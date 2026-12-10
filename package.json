@@ -1,6 +1,6 @@
 {
   "name": "@angular/cli",
-  "version": "22.4.0-next.0+sha-ae21295",
+  "version": "22.4.0-next.0+sha-d7b3572",
   "description": "CLI tool for Angular",
   "main": "lib/cli/index.js",
   "typings": "index.d.ts",
@@ -20,13 +20,13 @@
     "#version": "./bin/version.js"
   },
   "dependencies": {
-    "@angular-devkit/architect": "github:angular/angular-devkit-architect-builds#ae21295",
-    "@angular-devkit/core": "github:angular/angular-devkit-core-builds#ae21295",
-    "@angular-devkit/schematics": "github:angular/angular-devkit-schematics-builds#ae21295",
+    "@angular-devkit/architect": "github:angular/angular-devkit-architect-builds#d7b3572",
+    "@angular-devkit/core": "github:angular/angular-devkit-core-builds#d7b3572",
+    "@angular-devkit/schematics": "github:angular/angular-devkit-schematics-builds#d7b3572",
     "@inquirer/prompts": "8.8.1",
     "@listr2/prompt-adapter-inquirer": "4.3.4",
     "@modelcontextprotocol/server": "2.4.0",
-    "@schematics/angular": "github:angular/schematics-angular-builds#ae21295",
+    "@schematics/angular": "github:angular/schematics-angular-builds#d7b3572",
     "jsonc-parser": "3.3.1",
     "listr2": "11.4.1",
     "npm-package-arg": "14.0.0",
@@ -38,14 +38,14 @@
   "ng-update": {
     "migrations": "@schematics/angular/migrations/migration-collection.json",
     "packageGroup": {
-      "@angular/cli": "github:angular/cli-builds#ae21295",
-      "@angular/build": "github:angular/angular-build-builds#ae21295",
-      "@angular/ssr": "github:angular/angular-ssr-builds#ae21295",
-      "@angular-devkit/architect": "github:angular/angular-devkit-architect-builds#ae21295",
-      "@angular-devkit/build-angular": "github:angular/angular-devkit-build-angular-builds#ae21295",
-      "@angular-devkit/build-webpack": "github:angular/angular-devkit-build-webpack-builds#ae21295",
-      "@angular-devkit/core": "github:angular/angular-devkit-core-builds#ae21295",
-      "@angular-devkit/schematics": "github:angular/angular-devkit-schematics-builds#ae21295"
+      "@angular/cli": "github:angular/cli-builds#d7b3572",
+      "@angular/build": "github:angular/angular-build-builds#d7b3572",
+      "@angular/ssr": "github:angular/angular-ssr-builds#d7b3572",
+      "@angular-devkit/architect": "github:angular/angular-devkit-architect-builds#d7b3572",
+      "@angular-devkit/build-angular": "github:angular/angular-devkit-build-angular-builds#d7b3572",
+      "@angular-devkit/build-webpack": "github:angular/angular-devkit-build-webpack-builds#d7b3572",
+      "@angular-devkit/core": "github:angular/angular-devkit-core-builds#d7b3572",
+      "@angular-devkit/schematics": "github:angular/angular-devkit-schematics-builds#d7b3572"
     }
   },
   "repository": {
