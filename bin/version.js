@@ -15,7 +15,7 @@ var SUPPORTED_NODE_VERSIONS = '^22.22.3 || ^24.15.0 || >=26.0.0';
 /**
  * The version of the Angular CLI.
  */
-var VERSION = '22.3.1+sha-3552330';
+var VERSION = '22.3.1+sha-8b69b7a';
 
 /**
  * The supported Node.js versions.
